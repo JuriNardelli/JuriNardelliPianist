@@ -120,7 +120,7 @@ export function LearnPage() {
           sound like the pianist you know you can be
         </h1>
         <div className="mt-11 h-px w-16 bg-brass" />
-        <p className="mt-8 max-w-[620px] text-[20px] leading-[1.65] text-body">
+        <p className="mt-8 max-w-[620px] text-[17px] leading-[1.75] text-body">
           I help adults play the piano they&apos;ve always wanted to play. Real
           technique, real musicality &mdash; the way professionals actually
           learn.
@@ -144,7 +144,7 @@ export function LearnPage() {
               Start here: 4 practice secrets I learned from one of the
               world&apos;s greatest concert pianists
             </h2>
-            <p className="mt-6 text-[19px] leading-[1.65] text-body">
+            <p className="mt-6 text-[16px] leading-[1.75] text-body">
               I studied with one of the greatest concert pianists in the world.
               These are the 4 practice secrets he passed on to me &mdash;
               things no regular piano teacher will ever show you. Free, yours
@@ -154,7 +154,7 @@ export function LearnPage() {
               {guideTeasers.map((teaser) => (
                 <li
                   key={teaser}
-                  className="border-t border-line py-4 text-[18px] leading-[1.6] text-ivory"
+                  className="border-t border-line py-4 text-[15px] leading-[1.6] text-ivory"
                 >
                   {teaser}
                 </li>
@@ -209,7 +209,7 @@ export function LearnPage() {
                   </p>
                 ))}
               </div>
-              <p className="mt-8 border-t border-line pt-6 text-[18px] leading-[1.7] text-brass-light">
+              <p className="mt-8 border-t border-line pt-6 text-[15px] leading-[1.7] text-brass-light">
                 {col.answer}
               </p>
             </div>
@@ -229,7 +229,7 @@ export function LearnPage() {
             <h2 className={`mt-8 ${h2}`}>
               This could be you
             </h2>
-            <p className="mt-8 max-w-[520px] text-[20px] leading-[1.65] text-body">
+            <p className="mt-8 max-w-[520px] text-[17px] leading-[1.75] text-body">
               Leon started as an amateur in 2023. With consistent mentorship,
               he reached a{" "}
               <span className="text-ivory">semi-professional level</span>{" "}
@@ -245,7 +245,7 @@ export function LearnPage() {
             >
               <source src="/leon-chopin.mp4" type="video/mp4" />
             </video>
-            <figcaption className="mt-4 text-[16px] text-muted">
+            <figcaption className="mt-4 text-[13px] text-muted">
               Leon, adult student, performing Chopin&apos;s{" "}
               <span className="text-brass-light">
                 Etude Op. 10 No. 3
@@ -274,7 +274,7 @@ export function LearnPage() {
           <p className="mt-3 label text-muted">
             Concert pianist · MMus Piano Performance
           </p>
-          <div className="mt-8 space-y-5 text-[19px] leading-[1.65] text-body">
+          <div className="mt-8 space-y-5 text-[16px] leading-[1.75] text-body">
             <p>
               I trained at the conservatories of Milan and Siena and completed
               my Master&apos;s at the Conservatorium Maastricht. For over a
@@ -315,7 +315,7 @@ export function LearnPage() {
                   {col.items.map((item) => (
                     <li
                       key={item}
-                      className="flex gap-4 border-t border-line py-4 text-[18px] leading-[1.6] text-ivory"
+                      className="flex gap-4 border-t border-line py-4 text-[15px] leading-[1.6] text-ivory"
                     >
                       <span className="mt-[11px] h-px w-4 flex-none bg-brass" />
                       {item}
@@ -344,7 +344,7 @@ export function LearnPage() {
                 <h3 className="mt-3 font-display font-normal text-[24px]">
                   {pillar.title}
                 </h3>
-                <p className="mt-3 text-[18px] leading-[1.65] text-paper-body">
+                <p className="mt-3 text-[15px] leading-[1.75] text-paper-body">
                   {pillar.description}
                 </p>
               </div>
@@ -377,7 +377,7 @@ export function LearnPage() {
                     </span>
                   </button>
                   {open && (
-                    <p className="pb-7 pr-10 text-[19px] leading-[1.65] text-body">
+                    <p className="pb-7 pr-10 text-[16px] leading-[1.75] text-body">
                       {faq.a}
                     </p>
                   )}
@@ -400,7 +400,7 @@ export function LearnPage() {
               <h3 className="font-display font-normal text-[28px]">
                 Start with the free guide
               </h3>
-              <p className="mt-4 text-[19px] leading-[1.65] text-body">
+              <p className="mt-4 text-[16px] leading-[1.75] text-body">
                 Not ready for lessons yet? No problem. Download the practice
                 guide and start improving today.
               </p>
@@ -413,7 +413,7 @@ export function LearnPage() {
               <h3 className="mt-4 font-display font-normal text-[28px]">
                 Book a free discovery call
               </h3>
-              <p className="mt-4 text-[19px] leading-[1.65] text-body">
+              <p className="mt-4 text-[16px] leading-[1.75] text-body">
                 Ready to start? Book a free 20-minute call. No pressure &mdash;
                 just a conversation about where you are and where you want to
                 go.

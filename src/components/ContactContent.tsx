@@ -14,7 +14,7 @@ export function ContactContent() {
           {CONTACT_EMAIL}
         </a>
         <div className="mt-10 h-px w-16 bg-brass" />
-        <p className="mt-8 max-w-[560px] text-[19px] leading-[1.65] text-body">
+        <p className="mt-8 max-w-[560px] text-[16px] leading-[1.75] text-body">
           For concerts, collaborations and lessons, write directly or use the
           form below.
         </p>

@@ -45,7 +45,7 @@ export function ContactForm() {
         <h3 className="font-display font-normal text-[32px]">
           Thank you.
         </h3>
-        <p className="mt-4 text-[19px] leading-[1.65] text-body">
+        <p className="mt-4 text-[16px] leading-[1.75] text-body">
           Your message has been sent. You will receive a reply as soon as
           possible.
         </p>

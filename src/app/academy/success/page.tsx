@@ -19,11 +19,11 @@ export default function SuccessPage() {
             Welcome to the Academy.
           </h1>
           <div className="mt-10 h-px w-16 bg-brass" />
-          <p className="mt-8 text-[20px] leading-[1.65] text-body">
+          <p className="mt-8 text-[17px] leading-[1.75] text-body">
             Your payment was successful. I&apos;m excited to begin this journey
             with you.
           </p>
-          <p className="mt-5 text-[19px] leading-[1.65] text-body">
+          <p className="mt-5 text-[16px] leading-[1.75] text-body">
             You&apos;ll receive a confirmation email shortly with next steps to
             schedule your first lesson.
           </p>

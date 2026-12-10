@@ -32,7 +32,7 @@ export function BlogContent() {
                     <h2 className="font-display font-normal text-[clamp(26px,2.6vw,36px)] leading-[1.2] group-hover:text-brass-light">
                       {article.title}
                     </h2>
-                    <p className="mt-4 text-[19px] leading-[1.65] text-body">
+                    <p className="mt-4 text-[16px] leading-[1.75] text-body">
                       {article.excerpt}
                     </p>
                     <p className="mt-5 label text-muted">

@@ -63,7 +63,7 @@ export default function Home() {
               Juri Nardelli is an Italian pianist, performer and{" "}
               teacher.
             </h2>
-            <div className="mt-10 space-y-[22px] text-[19px] leading-[1.65] text-body">
+            <div className="mt-10 space-y-[22px] text-[16px] leading-[1.75] text-body">
               <p>
                 He trained at the conservatories of Milan and Siena and
                 completed his Master of Music in Piano Performance at the
@@ -137,7 +137,7 @@ export default function Home() {
                 <h2 className="mt-9 font-display font-normal text-[clamp(40px,4.2vw,62px)] leading-[1.08]">
                   An online piano academy for adults.
                 </h2>
-                <p className="mt-9 max-w-[520px] text-[19px] leading-[1.65] text-paper-body">
+                <p className="mt-9 max-w-[520px] text-[16px] leading-[1.75] text-paper-body">
                   A structured path through the piano, from the first notes to
                   the great repertoire. Conservatory-level teaching, built for
                   adults with jobs, families and limited practice time.
@@ -170,7 +170,7 @@ export default function Home() {
                   <h3 className="mt-[18px] font-display font-normal text-[32px] leading-[1.2]">
                     {a.title}
                   </h3>
-                  <p className="mt-[18px] text-[18px] leading-[1.65] text-paper-body">
+                  <p className="mt-[18px] text-[15px] leading-[1.75] text-paper-body">
                     {a.text}
                   </p>
                 </div>
@@ -187,7 +187,7 @@ export default function Home() {
                   <h3 className="mt-3 font-display font-normal text-[24px]">
                     {s.title}
                   </h3>
-                  <p className="mt-3 text-[18px] leading-[1.65] text-paper-body">
+                  <p className="mt-3 text-[15px] leading-[1.75] text-paper-body">
                     {s.text}
                   </p>
                 </li>

@@ -17,7 +17,7 @@ export function BiographyFull() {
           <p className="mt-8 max-w-[520px] font-display font-normal text-[clamp(22px,2vw,28px)] leading-[1.4] text-ivory">
             Italian pianist, performer and teacher.
           </p>
-          <p className="mt-6 max-w-[520px] text-[19px] leading-[1.65] text-body">
+          <p className="mt-6 max-w-[520px] text-[16px] leading-[1.75] text-body">
             An award-winning pianist, he performs as soloist, chamber musician
             and répétiteur, and teaches pianists of all levels from around the
             world.
@@ -44,7 +44,7 @@ export function BiographyFull() {
               From Milan and Siena to Maastricht.
             </h2>
           </div>
-          <div className="space-y-6 text-[19px] leading-[1.65] text-body md:pt-[86px]">
+          <div className="space-y-6 text-[16px] leading-[1.75] text-body md:pt-[86px]">
             <p>
               Born in Italy, Juri Nardelli began playing the piano as a child.
               He trained at the Conservatorio G. Verdi in Milan and at the
@@ -82,7 +82,7 @@ export function BiographyFull() {
             </h2>
           </div>
           <div className="md:pt-[86px]">
-            <div className="space-y-6 text-[19px] leading-[1.65] text-body">
+            <div className="space-y-6 text-[16px] leading-[1.75] text-body">
               <p>
                 He has performed as soloist, chamber musician and opera
                 répétiteur in Italy, the Netherlands, France, Belgium, Germany,
@@ -108,7 +108,7 @@ export function BiographyFull() {
           </h2>
         </div>
         <div className="md:pt-[86px]">
-          <div className="space-y-6 text-[19px] leading-[1.65] text-body">
+          <div className="space-y-6 text-[16px] leading-[1.75] text-body">
             <p>
               Alongside his concert activity, he teaches pianists of all levels
               from around the world. Since 2020 he has taught online, which

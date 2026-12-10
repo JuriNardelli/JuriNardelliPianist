@@ -11,7 +11,7 @@ export function LeadMagnet() {
             4 practice secrets I learned from one of the world&apos;s{" "}
             greatest pianists.
           </h2>
-          <p className="mt-5 max-w-[520px] text-[19px] leading-[1.65] text-body">
+          <p className="mt-5 max-w-[520px] text-[16px] leading-[1.75] text-body">
             A short PDF on practising better in less time. Sent straight to
             your inbox.
           </p>

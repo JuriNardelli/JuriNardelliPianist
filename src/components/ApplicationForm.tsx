@@ -45,7 +45,7 @@ export function ApplicationForm() {
         <h3 className="font-display font-normal text-[28px]">
           Application received.
         </h3>
-        <p className="mt-4 text-[19px] leading-[1.65] text-body">
+        <p className="mt-4 text-[16px] leading-[1.75] text-body">
           Thank you for your interest. I&apos;ll review your application and
           get back to you within 48 hours.
         </p>
@@ -134,7 +134,7 @@ export function ApplicationForm() {
         {status === "loading" ? "Sending" : "Submit application"}
       </button>
 
-      <p className="text-[16px] text-muted">
+      <p className="text-[13px] text-muted">
         I&apos;ll respond within 48 hours to schedule a free consultation call.
       </p>
     </form>

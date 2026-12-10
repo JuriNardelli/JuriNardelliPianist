@@ -27,7 +27,7 @@ export function FreeGuidePage() {
             greatest concert pianists
           </h1>
           <div className="mt-10 h-px w-16 bg-brass" />
-          <p className="mt-8 max-w-[560px] text-[20px] leading-[1.65] text-body">
+          <p className="mt-8 max-w-[560px] text-[17px] leading-[1.75] text-body">
             The techniques I learned studying with one of the world&apos;s
             greatest pianists &mdash; now yours for free. Transform how you
             practice in one afternoon.
@@ -36,7 +36,7 @@ export function FreeGuidePage() {
             {teasers.map((teaser) => (
               <li
                 key={teaser}
-                className="border-t border-line py-4 text-[18px] leading-[1.6] text-ivory"
+                className="border-t border-line py-4 text-[15px] leading-[1.6] text-ivory"
               >
                 {teaser}
               </li>
@@ -48,7 +48,7 @@ export function FreeGuidePage() {
           <h2 className="font-display font-normal text-[30px]">
             Get the free guide
           </h2>
-          <p className="mb-8 mt-3 text-[18px] text-body">
+          <p className="mb-8 mt-3 text-[15px] text-body">
             Enter your email and it&apos;s yours instantly.
           </p>
           <GuideForm buttonLabel="Download the free guide" />
@@ -85,7 +85,7 @@ export function FreeGuidePage() {
             <p className="font-display font-normal text-[24px] leading-[1.3]">
               Juri Nardelli
             </p>
-            <p className="mt-3 text-[19px] leading-[1.65] text-body">
+            <p className="mt-3 text-[16px] leading-[1.75] text-body">
               Concert pianist and piano mentor. Trained at the conservatories
               of Milan and Siena and at the Conservatorium Maastricht.
             </p>
