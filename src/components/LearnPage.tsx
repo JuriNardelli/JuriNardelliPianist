@@ -48,7 +48,7 @@ const pillars = [
   },
 ];
 
-const roman = ["I.", "II.", "III.", "IV.", "V.", "VI."];
+const num = (i: number) => String(i + 1).padStart(2, "0");
 
 const faqs = [
   {
@@ -99,7 +99,7 @@ const experiencedOutcomes = [
   "Feel like a real pianist, not just someone who plays piano",
 ];
 
-const h2 = "font-display text-[clamp(34px,3.6vw,54px)] font-normal leading-[1.1]";
+const h2 = "font-display font-normal text-[clamp(34px,3.6vw,54px)] leading-[1.1]";
 
 /* ═══════════════════════════════════════════════════════════════
    MAIN COMPONENT
@@ -115,12 +115,12 @@ export function LearnPage() {
         <p className="label text-brass-light">
           Concert-level piano guidance for adults
         </p>
-        <h1 className="mt-8 max-w-[1100px] font-display text-[clamp(40px,5.6vw,88px)] font-normal leading-[1.04] tracking-[-0.01em]">
+        <h1 className="mt-8 max-w-[1100px] font-display font-normal text-[clamp(40px,5.6vw,88px)] leading-[1.04]">
           Whether you&apos;re starting from zero or finally ready to{" "}
-          <em>sound like the pianist you know you can be</em>
+          sound like the pianist you know you can be
         </h1>
         <div className="mt-11 h-px w-16 bg-brass" />
-        <p className="mt-8 max-w-[620px] text-[17px] leading-[1.8] text-body">
+        <p className="mt-8 max-w-[620px] text-[20px] leading-[1.65] text-body">
           I help adults play the piano they&apos;ve always wanted to play. Real
           technique, real musicality &mdash; the way professionals actually
           learn.
@@ -140,11 +140,11 @@ export function LearnPage() {
         <div className="mx-auto flex max-w-[1320px] flex-wrap items-start gap-14 md:gap-20">
           <div className="min-w-0 flex-[1_1_480px]">
             <p className="label text-brass-light">Free PDF guide</p>
-            <h2 className="mt-6 font-display text-[clamp(30px,3.2vw,46px)] font-normal leading-[1.15]">
+            <h2 className="mt-6 font-display font-normal text-[clamp(30px,3.2vw,46px)] leading-[1.15]">
               Start here: 4 practice secrets I learned from one of the
-              world&apos;s <em>greatest concert pianists</em>
+              world&apos;s greatest concert pianists
             </h2>
-            <p className="mt-6 text-[16px] leading-[1.85] text-body">
+            <p className="mt-6 text-[19px] leading-[1.65] text-body">
               I studied with one of the greatest concert pianists in the world.
               These are the 4 practice secrets he passed on to me &mdash;
               things no regular piano teacher will ever show you. Free, yours
@@ -154,7 +154,7 @@ export function LearnPage() {
               {guideTeasers.map((teaser) => (
                 <li
                   key={teaser}
-                  className="border-t border-line py-4 text-[15px] leading-[1.6] text-ivory"
+                  className="border-t border-line py-4 text-[18px] leading-[1.6] text-ivory"
                 >
                   {teaser}
                 </li>
@@ -169,9 +169,9 @@ export function LearnPage() {
 
       {/* ═══ 3. PAIN POINTS ═══ */}
       <section className="wrap section-y">
-        <SectionLabel numeral="I." label="Who it is for" />
+        <SectionLabel label="Who it is for" />
         <h2 className={`mt-8 ${h2}`}>
-          Does this sound like <em>you</em>?
+          Does this sound like you?
         </h2>
 
         <div className="mt-16 grid grid-cols-1 border-t border-line md:grid-cols-2">
@@ -196,28 +196,28 @@ export function LearnPage() {
                   : "md:pl-12"
               }`}
             >
-              <h3 className="font-display text-[30px] font-normal leading-[1.2]">
+              <h3 className="font-display font-normal text-[30px] leading-[1.2]">
                 {col.title}
               </h3>
               <div className="mt-8 space-y-4">
                 {col.quotes.map((q) => (
                   <p
                     key={q}
-                    className="font-display text-[19px] italic leading-[1.5] text-body"
+                    className="font-display font-normal text-[22px] leading-[1.5] text-body"
                   >
                     {q}
                   </p>
                 ))}
               </div>
-              <p className="mt-8 border-t border-line pt-6 text-[15px] leading-[1.7] text-brass-light">
+              <p className="mt-8 border-t border-line pt-6 text-[18px] leading-[1.7] text-brass-light">
                 {col.answer}
               </p>
             </div>
           ))}
         </div>
 
-        <p className="mt-12 font-display text-[clamp(22px,2vw,28px)]">
-          If you nodded yes, <em>you&apos;re in the right place.</em>
+        <p className="mt-12 font-display font-normal text-[clamp(22px,2vw,28px)]">
+          If you nodded yes, you&apos;re in the right place.
         </p>
       </section>
 
@@ -225,11 +225,11 @@ export function LearnPage() {
       <section className="section-y bg-band px-[5vw]">
         <div className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-14 md:gap-20">
           <div className="min-w-0 flex-[1_1_420px]">
-            <SectionLabel numeral="II." label="Real results" />
+            <SectionLabel label="Real results" />
             <h2 className={`mt-8 ${h2}`}>
-              This could be <em>you</em>
+              This could be you
             </h2>
-            <p className="mt-8 max-w-[520px] text-[17px] leading-[1.8] text-body">
+            <p className="mt-8 max-w-[520px] text-[20px] leading-[1.65] text-body">
               Leon started as an amateur in 2023. With consistent mentorship,
               he reached a{" "}
               <span className="text-ivory">semi-professional level</span>{" "}
@@ -245,11 +245,11 @@ export function LearnPage() {
             >
               <source src="/leon-chopin.mp4" type="video/mp4" />
             </video>
-            <figcaption className="mt-4 text-[13px] text-muted">
+            <figcaption className="mt-4 text-[16px] text-muted">
               Leon, adult student, performing Chopin&apos;s{" "}
-              <em className="font-display text-[15px] text-brass-light">
+              <span className="text-brass-light">
                 Etude Op. 10 No. 3
-              </em>
+              </span>
             </figcaption>
           </figure>
         </div>
@@ -267,14 +267,14 @@ export function LearnPage() {
           />
         </figure>
         <div className="min-w-0 flex-[1_1_420px]">
-          <SectionLabel numeral="III." label="Your mentor" />
+          <SectionLabel label="Your mentor" />
           <h2 className={`mt-8 ${h2}`}>
-            <em>Juri</em> Nardelli
+            Juri Nardelli
           </h2>
-          <p className="mt-3 text-[12px] uppercase tracking-[0.2em] text-muted">
+          <p className="mt-3 label text-muted">
             Concert pianist · MMus Piano Performance
           </p>
-          <div className="mt-8 space-y-5 text-[16px] leading-[1.85] text-body">
+          <div className="mt-8 space-y-5 text-[19px] leading-[1.65] text-body">
             <p>
               I trained at the conservatories of Milan and Siena and completed
               my Master&apos;s at the Conservatorium Maastricht. For over a
@@ -286,7 +286,7 @@ export function LearnPage() {
               players who are ready to finally sound like a real pianist. My
               approach comes straight from the concert stage.
             </p>
-            <p className="font-display text-[21px] italic leading-[1.5] text-ivory">
+            <p className="font-display font-normal text-[21px] leading-[1.5] text-ivory">
               The Chopin nocturne you&apos;ve always wanted to play matters more
               than my Master&apos;s degree &mdash; but my Master&apos;s degree
               is why you can trust me to get you there.
@@ -298,9 +298,9 @@ export function LearnPage() {
       {/* ═══ 6. TRANSFORMATION / OUTCOMES ═══ */}
       <section className="border-t border-line">
         <div className="wrap section-y">
-          <SectionLabel numeral="IV." label="Outcomes" />
+          <SectionLabel label="Outcomes" />
           <h2 className={`mt-8 ${h2}`}>
-            Where this <em>takes you</em>
+            Where this takes you
           </h2>
           <div className="mt-16 grid gap-14 md:grid-cols-2 md:gap-20">
             {[
@@ -308,14 +308,14 @@ export function LearnPage() {
               { title: "Ready to level up, you’ll…", items: experiencedOutcomes },
             ].map((col) => (
               <div key={col.title}>
-                <h3 className="font-display text-[26px] font-normal">
+                <h3 className="font-display font-normal text-[26px]">
                   {col.title}
                 </h3>
                 <ul className="mt-6 border-b border-line">
                   {col.items.map((item) => (
                     <li
                       key={item}
-                      className="flex gap-4 border-t border-line py-4 text-[15px] leading-[1.6] text-ivory"
+                      className="flex gap-4 border-t border-line py-4 text-[18px] leading-[1.6] text-ivory"
                     >
                       <span className="mt-[11px] h-px w-4 flex-none bg-brass" />
                       {item}
@@ -331,20 +331,20 @@ export function LearnPage() {
       {/* ═══ 7. WHAT'S INCLUDED — 6 PILLARS ═══ */}
       <section id="how-it-works" className="on-paper section-y bg-ivory px-[5vw] text-ink">
         <div className="mx-auto max-w-[1320px]">
-          <SectionLabel numeral="V." label="The full experience" onPaper />
+          <SectionLabel label="The full experience" onPaper />
           <h2 className={`mt-8 ${h2}`}>
-            Everything you need. <em>Nothing you don&apos;t.</em>
+            Everything you need. Nothing you don&apos;t.
           </h2>
           <div className="mt-16 grid grid-cols-1 gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
             {pillars.map((pillar, i) => (
               <div key={pillar.title} className="border-t border-ink py-8">
-                <span className="font-display text-[28px] italic text-paper-accent">
-                  {roman[i]}
+                <span className="label text-paper-accent">
+                  {num(i)}
                 </span>
-                <h3 className="mt-3 font-display text-[24px] font-normal">
+                <h3 className="mt-3 font-display font-normal text-[24px]">
                   {pillar.title}
                 </h3>
-                <p className="mt-3 text-[15px] leading-[1.75] text-paper-body">
+                <p className="mt-3 text-[18px] leading-[1.65] text-paper-body">
                   {pillar.description}
                 </p>
               </div>
@@ -356,9 +356,9 @@ export function LearnPage() {
       {/* ═══ 8. FAQ ═══ */}
       <section className="wrap section-y">
         <div className="mx-auto max-w-[820px]">
-          <SectionLabel numeral="VI." label="Questions" />
+          <SectionLabel label="Questions" />
           <h2 className={`mt-8 ${h2}`}>
-            Common <em>questions</em>
+            Common questions
           </h2>
           <div className="mt-12 border-b border-line">
             {faqs.map((faq, i) => {
@@ -369,7 +369,7 @@ export function LearnPage() {
                     type="button"
                     onClick={() => setExpandedFaq(open ? null : i)}
                     aria-expanded={open}
-                    className="flex w-full items-start justify-between gap-6 py-6 text-left font-display text-[21px] leading-[1.4] text-ivory hover:text-brass-light"
+                    className="flex w-full items-start justify-between gap-6 py-6 text-left font-display font-normal text-[21px] leading-[1.4] text-ivory hover:text-brass-light"
                   >
                     <span>{faq.q}</span>
                     <span aria-hidden className="font-sans text-[20px] text-brass">
@@ -377,7 +377,7 @@ export function LearnPage() {
                     </span>
                   </button>
                   {open && (
-                    <p className="pb-7 pr-10 text-[16px] leading-[1.85] text-body">
+                    <p className="pb-7 pr-10 text-[19px] leading-[1.65] text-body">
                       {faq.a}
                     </p>
                   )}
@@ -391,16 +391,16 @@ export function LearnPage() {
       {/* ═══ 9. DUAL CTA — Guide + Discovery Call ═══ */}
       <section id="apply" className="border-t border-line">
         <div className="wrap section-y">
-          <SectionLabel numeral="VII." label="Next step" />
+          <SectionLabel label="Next step" />
           <h2 className={`mt-8 ${h2}`}>
-            Your next <em>step</em>
+            Your next step
           </h2>
           <div className="mt-16 grid gap-16 md:grid-cols-[1fr_1.3fr] md:gap-20">
             <div className="border-t border-line pt-10">
-              <h3 className="font-display text-[28px] font-normal">
+              <h3 className="font-display font-normal text-[28px]">
                 Start with the free guide
               </h3>
-              <p className="mt-4 text-[16px] leading-[1.85] text-body">
+              <p className="mt-4 text-[19px] leading-[1.65] text-body">
                 Not ready for lessons yet? No problem. Download the practice
                 guide and start improving today.
               </p>
@@ -410,10 +410,10 @@ export function LearnPage() {
             </div>
             <div className="border-t border-brass pt-10">
               <p className="label text-brass-light">Limited spots</p>
-              <h3 className="mt-4 font-display text-[28px] font-normal">
+              <h3 className="mt-4 font-display font-normal text-[28px]">
                 Book a free discovery call
               </h3>
-              <p className="mt-4 text-[16px] leading-[1.85] text-body">
+              <p className="mt-4 text-[19px] leading-[1.65] text-body">
                 Ready to start? Book a free 20-minute call. No pressure &mdash;
                 just a conversation about where you are and where you want to
                 go.

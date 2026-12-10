@@ -29,14 +29,13 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
       <div className="flex items-center justify-between gap-5 px-[5vw] py-6 md:py-8">
         <Link
           href="/"
-          aria-label="Juri Nardelli, home"
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-brass font-display text-[18px] text-ivory hover:text-ivory"
+          className="font-display text-[22px] text-ivory hover:text-brass-light"
         >
-          J<span className="text-brass-light">N</span>
+          Juri Nardelli
         </Link>
 
         <nav aria-label="Main" className="hidden md:block">
-          <ul className="flex gap-9 text-[12px] uppercase tracking-[0.22em]">
+          <ul className="flex gap-9 label">
             {navItems.map((item) => (
               <li key={item.label}>
                 <Link href={item.href} className="text-ivory hover:text-brass-light">
@@ -70,7 +69,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
                 <Link
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="block py-5 font-display text-[28px] text-ivory hover:text-brass-light"
+                  className="block py-5 font-display font-normal text-[30px] text-ivory hover:text-brass-light"
                 >
                   {item.label}
                 </Link>

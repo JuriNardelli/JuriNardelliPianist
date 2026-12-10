@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { CONTACT_EMAIL } from "@/lib/site";
 
-const labelClass = "label mb-3 block text-[11px] text-muted";
+const labelClass = "label mb-3 block text-[16px] text-muted";
 
 export function ApplicationForm() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -42,10 +42,10 @@ export function ApplicationForm() {
   if (status === "success") {
     return (
       <div className="border-t border-brass pt-8">
-        <h3 className="font-display text-[28px] font-normal">
+        <h3 className="font-display font-normal text-[28px]">
           Application received.
         </h3>
-        <p className="mt-4 text-[16px] leading-[1.85] text-body">
+        <p className="mt-4 text-[19px] leading-[1.65] text-body">
           Thank you for your interest. I&apos;ll review your application and
           get back to you within 48 hours.
         </p>
@@ -134,7 +134,7 @@ export function ApplicationForm() {
         {status === "loading" ? "Sending" : "Submit application"}
       </button>
 
-      <p className="text-[13px] text-muted">
+      <p className="text-[16px] text-muted">
         I&apos;ll respond within 48 hours to schedule a free consultation call.
       </p>
     </form>

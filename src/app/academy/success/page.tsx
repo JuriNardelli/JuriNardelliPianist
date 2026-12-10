@@ -15,15 +15,15 @@ export default function SuccessPage() {
       <main className="wrap section-y">
         <div className="max-w-[640px]">
           <p className="label text-brass-light">Academy</p>
-          <h1 className="mt-7 font-display text-[clamp(40px,5vw,72px)] font-normal leading-[1.05]">
-            Welcome to the <em>Academy</em>.
+          <h1 className="mt-7 font-display font-normal text-[clamp(40px,5vw,72px)] leading-[1.05]">
+            Welcome to the Academy.
           </h1>
           <div className="mt-10 h-px w-16 bg-brass" />
-          <p className="mt-8 text-[17px] leading-[1.8] text-body">
+          <p className="mt-8 text-[20px] leading-[1.65] text-body">
             Your payment was successful. I&apos;m excited to begin this journey
             with you.
           </p>
-          <p className="mt-5 text-[16px] leading-[1.85] text-body">
+          <p className="mt-5 text-[19px] leading-[1.65] text-body">
             You&apos;ll receive a confirmation email shortly with next steps to
             schedule your first lesson.
           </p>

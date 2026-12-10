@@ -15,8 +15,8 @@
   --color-line: rgba(238, 232, 221, 0.14);
   --color-line-dark: rgba(10, 9, 8, 0.2);
 
-  --font-display: var(--font-bodoni), "Bodoni Moda", Georgia, serif;
-  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-display: var(--font-garamond), "EB Garamond", Garamond, Georgia, serif;
+  --font-sans: var(--font-garamond), "EB Garamond", Garamond, Georgia, serif;
 }
 
 * {
@@ -30,8 +30,9 @@ html {
 body {
   background: #0a0908;
   color: #eee8dd;
-  font-family: var(--font-manrope), system-ui, sans-serif;
-  font-size: 16px;
+  font-family: var(--font-garamond), Georgia, serif;
+  font-size: 19px;
+  font-feature-settings: "kern", "liga", "onum";
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -68,16 +69,11 @@ a {
   }
 
   .label {
-    font-family: var(--font-manrope), system-ui, sans-serif;
-    font-size: 12px;
-    letter-spacing: 0.32em;
-    text-transform: uppercase;
-  }
-
-  .numeral {
-    font-family: var(--font-bodoni), Georgia, serif;
-    font-style: italic;
-    font-size: 22px;
+    font-family: var(--font-garamond), Georgia, serif;
+    font-size: 19px;
+    font-variant-caps: all-small-caps;
+    font-feature-settings: "c2sc", "smcp", "lnum";
+    letter-spacing: 0.08em;
   }
 
   .btn-primary {
@@ -88,10 +84,9 @@ a {
     padding: 0 30px;
     background: #eee8dd;
     color: #0a0908;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
+    font-size: 19px;
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.08em;
     border: 0;
     cursor: pointer;
   }
@@ -112,10 +107,9 @@ a {
     padding: 0 30px;
     background: #0a0908;
     color: #eee8dd;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
+    font-size: 19px;
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.08em;
   }
   .btn-dark:hover {
     background: #3e3a33;
@@ -127,9 +121,9 @@ a {
     align-items: center;
     padding-bottom: 6px;
     border-bottom: 1px solid #b89b6a;
-    font-size: 12px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
+    font-size: 19px;
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.08em;
     color: inherit;
   }
   .btn-text:hover {
@@ -150,8 +144,8 @@ a {
     border: 1px solid rgba(238, 232, 221, 0.35);
     border-radius: 0;
     color: #eee8dd;
-    font-family: var(--font-manrope), system-ui, sans-serif;
-    font-size: 15px;
+    font-family: var(--font-garamond), Georgia, serif;
+    font-size: 18px;
   }
   .field::placeholder {
     color: #a39c8e;
@@ -167,23 +161,23 @@ a {
 
 /* ── Journal article body ───────────────────────────────────── */
 .article-body {
-  font-size: 17px;
-  line-height: 1.85;
+  font-size: 21px;
+  line-height: 1.6;
   color: #bdb5a6;
 }
 .article-body > p + p {
   margin-top: 1.4em;
 }
 .article-body > p.lede {
-  font-size: 19px;
-  line-height: 1.75;
+  font-size: 24px;
+  line-height: 1.5;
   color: #eee8dd;
 }
 .article-body > h2 {
   margin: 2.6em 0 0.9em;
-  font-family: var(--font-bodoni), Georgia, serif;
+  font-family: var(--font-garamond), Georgia, serif;
   font-weight: 400;
-  font-size: 30px;
+  font-size: 32px;
   line-height: 1.2;
   color: #eee8dd;
 }
@@ -191,17 +185,17 @@ a {
   margin: 2.4em 0;
   padding: 4px 0 4px 28px;
   border-left: 1px solid #b89b6a;
-  font-family: var(--font-bodoni), Georgia, serif;
+  font-family: var(--font-garamond), Georgia, serif;
   font-style: italic;
-  font-size: 26px;
-  line-height: 1.4;
+  font-size: 28px;
+  line-height: 1.35;
   color: #eee8dd;
 }
 
 /* ── Brevo guide form, restyled ─────────────────────────────── */
 .guide-form .sib-form {
   padding: 0 !important;
-  font-family: var(--font-manrope), system-ui, sans-serif !important;
+  font-family: var(--font-garamond), Georgia, serif !important;
   text-align: left !important;
 }
 .guide-form .sib-form-container,
@@ -240,13 +234,13 @@ a {
   border: 1px solid rgba(238, 232, 221, 0.35) !important;
   border-radius: 0 !important;
   color: #eee8dd !important;
-  font-family: var(--font-manrope), system-ui, sans-serif !important;
-  font-size: 15px !important;
+  font-family: var(--font-garamond), Georgia, serif !important;
+  font-size: 18px !important;
   box-shadow: none !important;
 }
 .guide-form .input::placeholder {
   color: #a39c8e !important;
-  font-family: var(--font-manrope), system-ui, sans-serif !important;
+  font-family: var(--font-garamond), Georgia, serif !important;
 }
 .guide-form .input:focus {
   border-color: #c8ad7e !important;
@@ -260,11 +254,10 @@ a {
   color: #0a0908 !important;
   border: 0 !important;
   border-radius: 0 !important;
-  font-family: var(--font-manrope), system-ui, sans-serif !important;
-  font-size: 12px !important;
-  font-weight: 600 !important;
-  letter-spacing: 0.2em !important;
-  text-transform: uppercase !important;
+  font-family: var(--font-garamond), Georgia, serif !important;
+  font-size: 19px !important;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em !important;
   cursor: pointer;
   white-space: nowrap;
 }
@@ -280,7 +273,7 @@ a {
 .guide-form .entry__error {
   margin-top: 8px !important;
   padding: 6px 10px !important;
-  font-family: var(--font-manrope), system-ui, sans-serif !important;
+  font-family: var(--font-garamond), Georgia, serif !important;
   font-size: 13px !important;
   border-radius: 0 !important;
 }
@@ -288,7 +281,7 @@ a {
   margin: 0 0 16px !important;
   padding: 14px 16px !important;
   border-radius: 0 !important;
-  font-family: var(--font-manrope), system-ui, sans-serif !important;
+  font-family: var(--font-garamond), Georgia, serif !important;
   font-size: 14px !important;
   max-width: 100% !important;
 }

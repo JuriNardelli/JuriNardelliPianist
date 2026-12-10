@@ -9,12 +9,12 @@ export function ContactContent() {
         <p className="label text-brass-light">Contact</p>
         <a
           href={`mailto:${CONTACT_EMAIL}`}
-          className="mt-7 block break-words font-display text-[clamp(30px,5.4vw,84px)] italic leading-[1.05] text-ivory hover:text-brass-light"
+          className="mt-7 block break-words font-display font-normal text-[clamp(30px,5.4vw,84px)] leading-[1.05] text-ivory hover:text-brass-light"
         >
           {CONTACT_EMAIL}
         </a>
         <div className="mt-10 h-px w-16 bg-brass" />
-        <p className="mt-8 max-w-[560px] text-[16px] leading-[1.85] text-body">
+        <p className="mt-8 max-w-[560px] text-[19px] leading-[1.65] text-body">
           For concerts, collaborations and lessons, write directly or use the
           form below.
         </p>

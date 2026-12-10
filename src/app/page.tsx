@@ -58,12 +58,12 @@ export default function Home() {
           className="wrap section-y flex flex-wrap items-start gap-14 md:gap-20"
         >
           <div className="min-w-0 flex-[1_1_380px]">
-            <SectionLabel numeral="I." label="Biography" />
-            <h2 className="mt-9 font-display text-[clamp(34px,3.4vw,50px)] font-normal leading-[1.15]">
+            <SectionLabel label="Biography" />
+            <h2 className="mt-9 font-display font-normal text-[clamp(34px,3.4vw,50px)] leading-[1.15]">
               Juri Nardelli is an Italian pianist, performer and{" "}
-              <em>teacher</em>.
+              teacher.
             </h2>
-            <div className="mt-10 space-y-[22px] text-[16px] leading-[1.9] text-body">
+            <div className="mt-10 space-y-[22px] text-[19px] leading-[1.65] text-body">
               <p>
                 He trained at the conservatories of Milan and Siena and
                 completed his Master of Music in Piano Performance at the
@@ -119,9 +119,9 @@ export default function Home() {
               />
             </figure>
             <div className="min-w-0 flex-[1.1_1_460px]">
-              <SectionLabel numeral="II." label="Stages" />
-              <h2 className="mb-11 mt-9 font-display text-[clamp(36px,3.6vw,54px)] font-normal leading-[1.1]">
-                Soloist, chamber musician, <em>répétiteur</em>.
+              <SectionLabel label="Stages" />
+              <h2 className="mb-11 mt-9 font-display font-normal text-[clamp(36px,3.6vw,54px)] leading-[1.1]">
+                Soloist, chamber musician, répétiteur.
               </h2>
               <VenueList />
             </div>
@@ -133,11 +133,11 @@ export default function Home() {
           <div className="mx-auto max-w-[1320px]">
             <div className="flex flex-wrap items-center gap-14 md:gap-20">
               <div className="min-w-0 flex-[1_1_440px]">
-                <SectionLabel numeral="III." label="Academy" onPaper />
-                <h2 className="mt-9 font-display text-[clamp(40px,4.2vw,62px)] font-normal leading-[1.08]">
-                  An online piano academy <em>for adults</em>.
+                <SectionLabel label="Academy" onPaper />
+                <h2 className="mt-9 font-display font-normal text-[clamp(40px,4.2vw,62px)] leading-[1.08]">
+                  An online piano academy for adults.
                 </h2>
-                <p className="mt-9 max-w-[520px] text-[16px] leading-[1.85] text-paper-body">
+                <p className="mt-9 max-w-[520px] text-[19px] leading-[1.65] text-paper-body">
                   A structured path through the piano, from the first notes to
                   the great repertoire. Conservatory-level teaching, built for
                   adults with jobs, families and limited practice time.
@@ -164,13 +164,13 @@ export default function Home() {
                       : "md:pl-12"
                   }`}
                 >
-                  <p className="text-[12px] uppercase tracking-[0.24em] text-paper-accent">
+                  <p className="label text-paper-accent">
                     {a.label}
                   </p>
-                  <h3 className="mt-[18px] font-display text-[32px] font-normal leading-[1.2]">
+                  <h3 className="mt-[18px] font-display font-normal text-[32px] leading-[1.2]">
                     {a.title}
                   </h3>
-                  <p className="mt-[18px] text-[15px] leading-[1.8] text-paper-body">
+                  <p className="mt-[18px] text-[18px] leading-[1.65] text-paper-body">
                     {a.text}
                   </p>
                 </div>
@@ -181,13 +181,13 @@ export default function Home() {
             <ol className="mt-8 grid grid-cols-1 gap-10 md:grid-cols-3">
               {steps.map((s, i) => (
                 <li key={s.title} className="border-t border-ink pt-6">
-                  <span className="font-display text-[40px] italic text-paper-accent">
-                    {i + 1}
+                  <span className="label text-paper-accent">
+                    {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="mt-3 font-display text-[24px] font-normal">
+                  <h3 className="mt-3 font-display font-normal text-[24px]">
                     {s.title}
                   </h3>
-                  <p className="mt-3 text-[15px] leading-[1.75] text-paper-body">
+                  <p className="mt-3 text-[18px] leading-[1.65] text-paper-body">
                     {s.text}
                   </p>
                 </li>
@@ -211,9 +211,9 @@ export default function Home() {
         <section id="journal" className="wrap section-y">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
-              <SectionLabel numeral="IV." label="Journal" />
-              <h2 className="mt-8 font-display text-[clamp(36px,3.6vw,54px)] font-normal leading-[1.1]">
-                Notes on playing and <em>practising</em>.
+              <SectionLabel label="Journal" />
+              <h2 className="mt-8 font-display font-normal text-[clamp(36px,3.6vw,54px)] leading-[1.1]">
+                Notes on playing and practising.
               </h2>
             </div>
             <Link href="/blog" className="btn-text">
@@ -227,10 +227,10 @@ export default function Home() {
                 href={`/blog/${a.slug}`}
                 className="group block border-t border-[rgba(238,232,221,.25)] pt-[26px] text-ivory"
               >
-                <p className="text-[12px] uppercase tracking-[0.2em] text-muted">
+                <p className="label text-muted">
                   {a.category}
                 </p>
-                <h3 className="mt-4 font-display text-[26px] font-normal leading-[1.25] group-hover:text-brass-light">
+                <h3 className="mt-4 font-display font-normal text-[26px] leading-[1.25] group-hover:text-brass-light">
                   {a.shortTitle}
                 </h3>
               </Link>

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { CONTACT_EMAIL } from "@/lib/site";
 
-const labelClass = "label mb-3 block text-[11px] text-muted";
+const labelClass = "label mb-3 block text-[16px] text-muted";
 
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -42,10 +42,10 @@ export function ContactForm() {
   if (status === "success") {
     return (
       <div className="border-t border-brass pt-8">
-        <h3 className="font-display text-[32px] font-normal">
+        <h3 className="font-display font-normal text-[32px]">
           Thank you.
         </h3>
-        <p className="mt-4 text-[16px] leading-[1.85] text-body">
+        <p className="mt-4 text-[19px] leading-[1.65] text-body">
           Your message has been sent. You will receive a reply as soon as
           possible.
         </p>

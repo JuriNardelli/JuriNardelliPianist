@@ -1,21 +1,14 @@
 import type { Metadata } from "next";
-import { Bodoni_Moda, Manrope } from "next/font/google";
+import { EB_Garamond } from "next/font/google";
 import { JsonLd, WEBSITE_JSONLD, PERSON_JSONLD } from "@/lib/structured-data";
 import { SITE_DESCRIPTION } from "@/lib/site";
 import "./globals.css";
 
-const bodoni = Bodoni_Moda({
-  variable: "--font-bodoni",
+const garamond = EB_Garamond({
+  variable: "--font-garamond",
   subsets: ["latin"],
   weight: ["400", "500"],
   style: ["normal", "italic"],
-  display: "swap",
-});
-
-const manrope = Manrope({
-  variable: "--font-manrope",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
   display: "swap",
 });
 
@@ -71,7 +64,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${bodoni.variable} ${manrope.variable} antialiased`}>
+      <body className={`${garamond.variable} antialiased`}>
         {children}
         <JsonLd
           data={{

@@ -22,12 +22,12 @@ export function FreeGuidePage() {
       <section className="wrap flex flex-wrap items-start gap-14 pb-24 pt-16 md:gap-20 md:pb-[150px] md:pt-24">
         <div className="min-w-0 flex-[1_1_480px]">
           <p className="label text-brass-light">Free PDF guide</p>
-          <h1 className="mt-7 font-display text-[clamp(38px,4.6vw,68px)] font-normal leading-[1.08]">
+          <h1 className="mt-7 font-display font-normal text-[clamp(38px,4.6vw,68px)] leading-[1.08]">
             4 practice secrets I learned from one of the world&apos;s{" "}
-            <em>greatest concert pianists</em>
+            greatest concert pianists
           </h1>
           <div className="mt-10 h-px w-16 bg-brass" />
-          <p className="mt-8 max-w-[560px] text-[17px] leading-[1.8] text-body">
+          <p className="mt-8 max-w-[560px] text-[20px] leading-[1.65] text-body">
             The techniques I learned studying with one of the world&apos;s
             greatest pianists &mdash; now yours for free. Transform how you
             practice in one afternoon.
@@ -36,7 +36,7 @@ export function FreeGuidePage() {
             {teasers.map((teaser) => (
               <li
                 key={teaser}
-                className="border-t border-line py-4 text-[15px] leading-[1.6] text-ivory"
+                className="border-t border-line py-4 text-[18px] leading-[1.6] text-ivory"
               >
                 {teaser}
               </li>
@@ -45,10 +45,10 @@ export function FreeGuidePage() {
         </div>
 
         <div className="min-w-0 flex-[1_1_380px] border-t border-brass pt-10 md:mt-[52px]">
-          <h2 className="font-display text-[30px] font-normal">
+          <h2 className="font-display font-normal text-[30px]">
             Get the free guide
           </h2>
-          <p className="mb-8 mt-3 text-[15px] text-body">
+          <p className="mb-8 mt-3 text-[18px] text-body">
             Enter your email and it&apos;s yours instantly.
           </p>
           <GuideForm buttonLabel="Download the free guide" />
@@ -61,7 +61,7 @@ export function FreeGuidePage() {
           {trust.map((t) => (
             <li
               key={t}
-              className="text-[12px] uppercase leading-[1.8] tracking-[0.2em] text-muted"
+              className="label text-muted"
             >
               {t}
             </li>
@@ -82,10 +82,10 @@ export function FreeGuidePage() {
             />
           </div>
           <div className="max-w-[640px]">
-            <p className="font-display text-[24px] leading-[1.3]">
-              <em>Juri</em> Nardelli
+            <p className="font-display font-normal text-[24px] leading-[1.3]">
+              Juri Nardelli
             </p>
-            <p className="mt-3 text-[16px] leading-[1.8] text-body">
+            <p className="mt-3 text-[19px] leading-[1.65] text-body">
               Concert pianist and piano mentor. Trained at the conservatories
               of Milan and Siena and at the Conservatorium Maastricht.
             </p>

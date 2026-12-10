@@ -23,7 +23,7 @@ export function Footer({ simple = false }: { simple?: boolean }) {
             <p className="label text-muted">Contact</p>
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="mt-7 block break-words font-display text-[clamp(30px,5.4vw,84px)] italic leading-[1.05] text-ivory hover:text-brass-light"
+              className="mt-7 block break-words font-display font-normal text-[clamp(30px,5.4vw,84px)] leading-[1.05] text-ivory hover:text-brass-light"
             >
               {CONTACT_EMAIL}
             </a>
@@ -31,7 +31,7 @@ export function Footer({ simple = false }: { simple?: boolean }) {
         )}
 
         <div
-          className={`flex flex-wrap justify-between gap-6 border-t border-line pt-7 text-[12px] uppercase tracking-[0.18em] text-muted ${
+          className={`flex flex-wrap justify-between gap-6 border-t border-line pt-7 label text-muted ${
             simple ? "" : "mt-20 md:mt-[110px]"
           }`}
         >

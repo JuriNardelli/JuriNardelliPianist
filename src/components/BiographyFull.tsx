@@ -10,14 +10,14 @@ export function BiographyFull() {
       <section className="wrap flex flex-wrap items-end gap-14 pb-24 pt-16 md:gap-20 md:pb-[150px] md:pt-24">
         <div className="min-w-0 flex-[1_1_420px]">
           <p className="label text-brass-light">Biography</p>
-          <h1 className="mt-7 font-display text-[clamp(48px,6vw,96px)] font-normal leading-[0.98] tracking-[-0.01em]">
-            <em>Juri</em> Nardelli
+          <h1 className="mt-7 font-display font-normal text-[clamp(48px,6vw,96px)] leading-[0.98]">
+            Juri Nardelli
           </h1>
           <div className="mt-10 h-px w-16 bg-brass" />
-          <p className="mt-8 max-w-[520px] font-display text-[clamp(22px,2vw,28px)] leading-[1.4] text-ivory">
+          <p className="mt-8 max-w-[520px] font-display font-normal text-[clamp(22px,2vw,28px)] leading-[1.4] text-ivory">
             Italian pianist, performer and teacher.
           </p>
-          <p className="mt-6 max-w-[520px] text-[16px] leading-[1.85] text-body">
+          <p className="mt-6 max-w-[520px] text-[19px] leading-[1.65] text-body">
             An award-winning pianist, he performs as soloist, chamber musician
             and répétiteur, and teaches pianists of all levels from around the
             world.
@@ -39,12 +39,12 @@ export function BiographyFull() {
       <section className="border-t border-line">
         <div className="wrap section-y grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
           <div>
-            <SectionLabel numeral="I." label="Training" />
-            <h2 className="mt-8 font-display text-[clamp(32px,3.2vw,46px)] font-normal leading-[1.15]">
-              From Milan and Siena to <em>Maastricht</em>.
+            <SectionLabel label="Training" />
+            <h2 className="mt-8 font-display font-normal text-[clamp(32px,3.2vw,46px)] leading-[1.15]">
+              From Milan and Siena to Maastricht.
             </h2>
           </div>
-          <div className="space-y-6 text-[16px] leading-[1.85] text-body md:pt-[86px]">
+          <div className="space-y-6 text-[19px] leading-[1.65] text-body md:pt-[86px]">
             <p>
               Born in Italy, Juri Nardelli began playing the piano as a child.
               He trained at the Conservatorio G. Verdi in Milan and at the
@@ -76,13 +76,13 @@ export function BiographyFull() {
       <section className="section-y bg-band px-[5vw]">
         <div className="mx-auto grid max-w-[1320px] gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
           <div>
-            <SectionLabel numeral="II." label="On stage" />
-            <h2 className="mt-8 font-display text-[clamp(32px,3.2vw,46px)] font-normal leading-[1.15]">
-              Soloist, chamber musician, <em>répétiteur</em>.
+            <SectionLabel label="On stage" />
+            <h2 className="mt-8 font-display font-normal text-[clamp(32px,3.2vw,46px)] leading-[1.15]">
+              Soloist, chamber musician, répétiteur.
             </h2>
           </div>
           <div className="md:pt-[86px]">
-            <div className="space-y-6 text-[16px] leading-[1.85] text-body">
+            <div className="space-y-6 text-[19px] leading-[1.65] text-body">
               <p>
                 He has performed as soloist, chamber musician and opera
                 répétiteur in Italy, the Netherlands, France, Belgium, Germany,
@@ -102,13 +102,13 @@ export function BiographyFull() {
       {/* III. Teaching */}
       <section className="wrap section-y grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
         <div>
-          <SectionLabel numeral="III." label="Teaching" />
-          <h2 className="mt-8 font-display text-[clamp(32px,3.2vw,46px)] font-normal leading-[1.15]">
-            Teaching pianists <em>of all levels</em>.
+          <SectionLabel label="Teaching" />
+          <h2 className="mt-8 font-display font-normal text-[clamp(32px,3.2vw,46px)] leading-[1.15]">
+            Teaching pianists of all levels.
           </h2>
         </div>
         <div className="md:pt-[86px]">
-          <div className="space-y-6 text-[16px] leading-[1.85] text-body">
+          <div className="space-y-6 text-[19px] leading-[1.65] text-body">
             <p>
               Alongside his concert activity, he teaches pianists of all levels
               from around the world. Since 2020 he has taught online, which

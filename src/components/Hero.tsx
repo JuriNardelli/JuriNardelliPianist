@@ -22,13 +22,13 @@ export function Hero() {
 
       <div className="relative box-border w-full px-[5vw] pb-20 pt-12 lg:ml-auto lg:w-[min(600px,100%)] lg:pb-[110px] lg:pl-0 lg:pt-[220px]">
         <p className="label text-brass-light">Pianist</p>
-        <h1 className="mt-7 font-display text-[clamp(64px,7.2vw,120px)] font-normal leading-[0.92] tracking-[-0.02em]">
-          <em>Juri</em>
+        <h1 className="mt-5 font-display font-normal text-[clamp(64px,7.4vw,124px)] leading-[0.92] tracking-[-0.01em]">
+          Juri
           <br />
           Nardelli
         </h1>
         <div className="mt-11 h-px w-16 bg-brass" />
-        <p className="mt-7 max-w-[400px] text-[17px] leading-[1.7] text-[#CFC8BA]">
+        <p className="mt-6 max-w-[420px] text-[24px] italic leading-[1.5] text-[#CFC8BA]">
           Concert pianist and teacher.
         </p>
         <div className="mt-10 flex flex-wrap gap-4">
