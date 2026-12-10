@@ -1,60 +1,59 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Bodoni_Moda, Manrope } from "next/font/google";
 import { JsonLd, WEBSITE_JSONLD, PERSON_JSONLD } from "@/lib/structured-data";
+import { SITE_DESCRIPTION } from "@/lib/site";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const bodoni = Bodoni_Moda({
+  variable: "--font-bodoni",
   subsets: ["latin"],
+  weight: ["400", "500"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Juri Nardelli | Concert Pianist & Piano Teacher",
-  description:
-    "Concert pianist and piano teacher offering private piano lessons and mentorship for adults. Trained at G. Verdi Conservatory Milan and Conservatorium van Maastricht. Transform your playing with expert guidance.",
+  metadataBase: new URL("https://jurinardelli.com"),
+  title: "Juri Nardelli | Pianist",
+  description: SITE_DESCRIPTION,
   keywords: [
-    "piano lessons",
-    "piano teacher",
-    "online piano lessons",
-    "adult piano lessons",
-    "concert pianist",
-    "classical piano",
-    "piano mentorship",
-    "learn piano",
-    "piano instructor",
     "Juri Nardelli",
-    "private piano lessons",
-    "piano coaching",
+    "Italian pianist",
+    "concert pianist",
+    "piano teacher",
+    "online piano academy",
+    "piano lessons for adults",
+    "classical piano",
   ],
   authors: [{ name: "Juri Nardelli" }],
   openGraph: {
-    title: "Juri Nardelli | Concert Pianist & Piano Teacher",
-    description:
-      "Concert pianist offering private piano lessons and mentorship for dedicated students. Transform your playing with expert guidance from an internationally trained musician.",
+    title: "Juri Nardelli | Pianist",
+    description: SITE_DESCRIPTION,
     url: "https://jurinardelli.com",
     siteName: "Juri Nardelli",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://jurinardelli.com/portrait.jpg",
+        url: "https://jurinardelli.com/og.jpg",
         width: 1200,
         height: 630,
-        alt: "Juri Nardelli - Concert Pianist",
+        alt: "Juri Nardelli at the piano",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Juri Nardelli | Concert Pianist & Piano Teacher",
-    description:
-      "Concert pianist offering private piano lessons and mentorship. Transform your playing with expert guidance.",
-    images: ["https://jurinardelli.com/portrait.jpg"],
+    title: "Juri Nardelli | Pianist",
+    description: SITE_DESCRIPTION,
+    images: ["https://jurinardelli.com/og.jpg"],
   },
   robots: {
     index: true,
@@ -71,10 +70,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+    <html lang="en">
+      <body className={`${bodoni.variable} ${manrope.variable} antialiased`}>
         {children}
         <JsonLd
           data={{

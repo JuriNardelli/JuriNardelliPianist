@@ -150,7 +150,7 @@ export function PricingSection() {
               </button>
 
               <p className="mt-4 text-center text-xs text-zinc-600">
-                Secure payment via Stripe. You'll be redirected to checkout.
+                Secure payment via Stripe. You&apos;ll be redirected to checkout.
               </p>
             </div>
           </div>

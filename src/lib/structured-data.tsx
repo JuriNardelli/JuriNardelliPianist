@@ -1,3 +1,5 @@
+import { CONTACT_EMAIL, SITE_DESCRIPTION, SOCIAL } from "./site";
+
 export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return (
     <script
@@ -11,26 +13,27 @@ export const PERSON_JSONLD = {
   "@type": "Person",
   name: "Juri Nardelli",
   url: "https://jurinardelli.com",
-  image: "https://jurinardelli.com/portrait.jpg",
-  jobTitle: "Concert Pianist & Piano Teacher",
-  description:
-    "Concert pianist and piano teacher trained at G. Verdi Conservatory Milan and Conservatorium van Maastricht. Offering private online piano mentorship for adults.",
+  image: "https://jurinardelli.com/og.jpg",
+  email: `mailto:${CONTACT_EMAIL}`,
+  jobTitle: "Concert Pianist and Teacher",
+  nationality: "Italian",
+  description: SITE_DESCRIPTION,
   sameAs: [
-    "https://www.instagram.com/jnpianist/",
-    "https://www.youtube.com/channel/UCW__wlOO7iwwM2lGz8J8ywQ",
+    SOCIAL.instagram,
+    SOCIAL.youtube,
     "https://www.tiktok.com/@jnpianist",
     "https://www.facebook.com/jnpianist/",
   ],
   knowsAbout: [
     "Classical Piano",
     "Piano Performance",
+    "Chamber Music",
     "Piano Teaching",
-    "Music Education",
   ],
   alumniOf: [
     {
       "@type": "CollegeOrUniversity",
-      name: "G. Verdi Conservatory of Music, Milan",
+      name: "Conservatorio G. Verdi, Milan",
     },
     {
       "@type": "CollegeOrUniversity",
@@ -38,7 +41,7 @@ export const PERSON_JSONLD = {
     },
     {
       "@type": "CollegeOrUniversity",
-      name: "Conservatorium van Maastricht",
+      name: "Conservatorium Maastricht",
     },
   ],
 };
@@ -48,8 +51,7 @@ export const WEBSITE_JSONLD = {
   "@type": "WebSite",
   name: "Juri Nardelli",
   url: "https://jurinardelli.com",
-  description:
-    "Concert pianist and piano teacher offering private piano lessons and mentorship for adults.",
+  description: SITE_DESCRIPTION,
   author: PERSON_JSONLD,
 };
 

@@ -23,8 +23,8 @@ const chapters = [
   {
     id: 3,
     title: "The Conservatory Years",
-    year: "2010 – 2016",
-    text: "I trained at some of Italy's most prestigious institutions: the G. Verdi Conservatory in Milan and the ISSM Superior Musical Institute in Siena. In 2016, I was awarded a scholarship as the best student of the year and made my orchestral debut.",
+    year: "Conservatory",
+    text: "I trained at some of Italy's most prestigious institutions: the G. Verdi Conservatory in Milan and the ISSM Superior Musical Institute in Siena.",
     image: "/bio/debut.jpg",
     imagePosition: "object-[65%_center]",
   },
@@ -32,7 +32,7 @@ const chapters = [
     id: 4,
     title: "Master of Music",
     year: "2017 – 2019",
-    text: "At the Conservatorium van Maastricht, I completed my MMus in Piano Performance under Igor Roma, winner of the Liszt Competition. I was recipient of the Vocalis Scholarship for collaborative pianists and graduated with full marks, honour and distinction — the jury noting it as one of the best final performances in recent years.",
+    text: "At the Conservatorium van Maastricht, I completed my MMus in Piano Performance and graduated with full marks, honour and distinction — the jury noting it as one of the best final performances in recent years.",
     image: "/bio/chapter-5.jpg",
     imagePosition: "object-top",
   },
@@ -40,7 +40,7 @@ const chapters = [
     id: 5,
     title: "Opera & The Stage",
     year: "2002 – Present",
-    text: "Award winner at competitions including S.Vincenzo, Lamporecchio, Città di Firenze, Vocalis, Città di Grosseto, and the Maastricht Music Award. I've performed as soloist, chamber musician, and opera répétiteur at venues like Amiata Piano Festival, Muziekgebouw Eindhoven, Theater Vrijthof Maastricht, Concertzaal Tilburg, Auditorio Tenerife, Conservatorio Verdi Milan, Salone dei Cinquecento Florence, Teatro dei Rozzi Siena, Teatro dei Rinnovati Siena, Sala Rosa Siena, Festival Duino, Orbetello Piano Festival, Piano City Milan, and many others across Italy, France, Belgium, Germany, Spain, and England — collaborating with artists such as conductor Christopher Franklin and mezzo-soprano Siena Licht Miller.",
+    text: "An award-winning pianist, I've performed as soloist, chamber musician, and opera répétiteur at venues like Amiata Piano Festival, Muziekgebouw Eindhoven, Theater Vrijthof Maastricht, Concertzaal Tilburg, Auditorio Tenerife, Conservatorio Verdi Milan, Salone dei Cinquecento Florence, Teatro dei Rozzi Siena, Teatro dei Rinnovati Siena, Sala Rosa Siena, Festival Duino, Orbetello Piano Festival, Piano City Milan, and many others across Italy, France, Belgium, Germany, Spain, and England — collaborating with artists such as conductor Christopher Franklin and mezzo-soprano Siena Licht Miller.",
     image: "/bio/chapter-4.jpg",
     imagePosition: "object-[center_30%]",
   },
@@ -48,7 +48,7 @@ const chapters = [
     id: 6,
     title: "Educator & Innovator",
     year: "2020 – Present",
-    text: "Since 2020, I've run an online piano academy, delivering over 4,000 classes to students worldwide. I'm a pioneer of online teaching, developing a method that brings conservatory-level instruction to adult learners through technology.",
+    text: "Since 2020, I've run an online piano academy, teaching students worldwide. I'm a pioneer of online teaching, developing a method that brings conservatory-level instruction to adult learners through technology.",
     image: "/bio/chapter-6.jpg",
     imagePosition: "object-[left_35%]",
   },
@@ -195,7 +195,7 @@ export function BiographyStory() {
       >
         <div className="mx-auto h-px w-24 bg-gradient-to-r from-transparent via-zinc-600 to-transparent" />
         <p className="mt-12 text-lg font-light italic text-zinc-500">
-          "Music is the universal language that speaks directly to the soul."
+          &ldquo;Music is the universal language that speaks directly to the soul.&rdquo;
         </p>
         <p className="mt-4 text-sm text-zinc-600">— Juri Nardelli</p>
       </motion.div>

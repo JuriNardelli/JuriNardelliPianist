@@ -1,3 +1,2 @@
 export { Navbar } from "./Navbar";
 export { Hero } from "./Hero";
-export { BiographyStory } from "./BiographyStory";

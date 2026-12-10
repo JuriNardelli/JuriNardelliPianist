@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { BlogContent } from "@/components/BlogContent";
 
 export const metadata: Metadata = {
-  title: "Blog | Juri Nardelli - Thoughts on Piano",
+  title: "Journal | Juri Nardelli",
   description:
     "Notes on teaching, learning, and the piano life. Articles by concert pianist and teacher Juri Nardelli.",
   keywords: [
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "piano tips",
   ],
   openGraph: {
-    title: "Blog | Juri Nardelli",
+    title: "Journal | Juri Nardelli",
     description:
       "Notes on teaching, learning, and the piano life from a concert pianist.",
     url: "https://jurinardelli.com/blog",

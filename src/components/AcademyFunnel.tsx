@@ -349,9 +349,8 @@ export function AcademyFunnel() {
 
               <div className="mt-6 space-y-4 text-zinc-400 leading-relaxed">
                 <p>
-                  I trained at G. Verdi Milan and the Conservatorium Maastricht
-                  under Igor Roma &mdash; winner of the International Franz
-                  Liszt Piano Competition. For over a decade, I performed across
+                  I trained at the conservatories of Milan and Siena and
+                  completed my Master&apos;s at the Conservatorium Maastricht. For over a decade, I performed across
                   Europe&apos;s most prestigious stages.
                 </p>
                 <p>

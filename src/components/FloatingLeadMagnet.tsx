@@ -307,7 +307,7 @@ function SlidePanel({
           </button>
         </div>
         <p className="text-xs text-zinc-500 mb-3">
-          From a Liszt Competition winner &mdash; transform how you practice.
+          From one of the world&apos;s greatest pianists &mdash; transform how you practice.
         </p>
         <BrevoFormInline id="sib-form-panel" />
       </div>
@@ -366,7 +366,7 @@ function FormModal({ onClose }: { onClose: () => void }) {
         </h3>
 
         <p className="text-sm text-zinc-500 mb-6">
-          The techniques from a Liszt Competition winner &mdash; yours for free.
+          The techniques from one of the world&apos;s greatest pianists &mdash; yours for free.
         </p>
 
         <BrevoFormInline id="sib-form-modal" />
@@ -391,6 +391,7 @@ export function FloatingLeadMagnet() {
     const params = new URLSearchParams(window.location.search);
     const s = params.get("float") as FloatingStyle | null;
     if (s && ["bar", "widget", "panel"].includes(s)) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- preview-only URL switch
       setStyle(s);
     }
   }, []);

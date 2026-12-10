@@ -16,6 +16,11 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  async redirects() {
+    // /academy was replaced by /learn. /academy/success stays live because
+    // the Stripe checkout route still returns there.
+    return [{ source: "/academy", destination: "/learn", permanent: true }];
+  },
   async headers() {
     return [
       {

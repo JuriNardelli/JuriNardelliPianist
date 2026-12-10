@@ -18,11 +18,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free Guide: 4 Practice Secrets From a Concert Pianist",
     description:
-      "The techniques I learned studying under a Liszt Competition winner — now yours for free.",
+      "The techniques I learned studying with one of the world's greatest pianists, now yours for free.",
     url: "https://jurinardelli.com/free-guide",
     images: [
       {
-        url: "https://jurinardelli.com/bio/mentor-portrait.jpg",
+        url: "https://jurinardelli.com/og.jpg",
         width: 1200,
         height: 630,
         alt: "Juri Nardelli — Concert Pianist",
@@ -38,7 +38,7 @@ export default function FreeGuideLandingPage() {
   return (
     <>
       <Navbar />
-      <main className="bg-black">
+      <main>
         <FreeGuidePage />
       </main>
       <Footer />

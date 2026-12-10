@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Contact | Juri Nardelli",
   description:
-    "Get in touch with Juri Nardelli. Inquiries about performances, collaborations, piano lessons, and more.",
+    "Contact Juri Nardelli for concerts, collaborations and piano lessons.",
   keywords: [
     "contact pianist",
     "book pianist",
@@ -28,10 +28,10 @@ export default function ContactPage() {
   return (
     <>
       <Navbar />
-      <main className="bg-black">
+      <main>
         <ContactContent />
       </main>
-      <Footer />
+      <Footer simple />
     </>
   );
 }

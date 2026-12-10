@@ -1,171 +1,135 @@
-"use client";
-
-import { motion } from "framer-motion";
 import Image from "next/image";
-
-const chapters = [
-  {
-    id: 1,
-    title: "The Beginning",
-    year: "Early Years",
-    text: "Born in Italy, my journey with music began before I could even reach the piano keys. Growing up surrounded by classical recordings, the language of music became my mother tongue.",
-    image: "/bio/chapter-1.jpg",
-    imagePosition: "object-[center_60%]",
-  },
-  {
-    id: 2,
-    title: "First Keys",
-    year: "Childhood",
-    text: "I touched the piano for the first time as a child. What started as curiosity quickly transformed into obsession. At age 8, I met my first teacher — the mentor who shaped me into a musician. I owe him everything. His guidance is the reason I now dedicate myself to teaching: to give back what was so generously given to me.",
-    image: "/bio/chapter-2.jpg",
-    imagePosition: "object-top",
-  },
-  {
-    id: 3,
-    title: "The Conservatory Years",
-    year: "2010 – 2016",
-    text: "My path led me to Italy's finest institutions — the G. Verdi Conservatory in Milan, studying with E. Fedrigotti and E. Borri, and the ISSM in Siena under H. Moreno. These years were marked by growth and recognition: victories at Lamporecchio, S. Vincenzo, Città di Firenze, and Città di Grosseto, and the honour of the Torricelli Scholarship. It all culminated on 21 June 2016, when I stepped onto the stage of Teatro dei Rinnovati in Siena to perform Rachmaninov's Second Piano Concerto — my first time as soloist with orchestra.",
-    image: "/bio/debut.jpg",
-    imagePosition: "object-[65%_center]",
-  },
-  {
-    id: 4,
-    title: "Master of Music",
-    year: "2017 – 2019",
-    text: "At the Conservatorium van Maastricht, I completed my MMus in Piano Performance under Igor Roma, winner of the Liszt Competition. I was recipient of the Vocalis Scholarship for collaborative pianists and graduated with full marks, honour and distinction — the jury noting it as one of the best final performances in recent years.",
-    image: "/bio/chapter-5.jpg",
-    imagePosition: "object-top",
-  },
-  {
-    id: 5,
-    title: "Opera & The Stage",
-    year: "2002 – Present",
-    text: "I've performed as soloist, chamber musician, and opera répétiteur at venues like Amiata Piano Festival, Muziekgebouw Eindhoven, Theater Vrijthof Maastricht, Concertzaal Tilburg, Auditorio Tenerife, Conservatorio Verdi Milan, Salone dei Cinquecento Florence, Teatro dei Rozzi Siena, Teatro dei Rinnovati Siena, Sala Rosa Siena, Festival Duino, Orbetello Piano Festival, Piano City Milan, and many others across Italy, France, Belgium, Germany, Spain, and England — collaborating with artists such as conductor Christopher Franklin and mezzo-soprano Siena Licht Miller.",
-    image: "/bio/chapter-4.jpg",
-    imagePosition: "object-[center_30%]",
-  },
-  {
-    id: 6,
-    title: "Educator & Innovator",
-    year: "2020 – Present",
-    text: "Since 2020, I've run an online piano academy, delivering over 4,000 classes to students worldwide. I'm a pioneer of online teaching, developing a method that brings conservatory-level instruction to adult learners through technology.",
-    image: "/bio/chapter-6.jpg",
-    imagePosition: "object-[left_35%]",
-  },
-];
+import Link from "next/link";
+import { SectionLabel } from "./SectionHeading";
+import { VenueList } from "./VenueList";
 
 export function BiographyFull() {
   return (
-    <section className="relative bg-black overflow-hidden">
-      {/* Subtle gradient background — matching site style */}
-      <div className="absolute inset-0 bg-gradient-to-b from-zinc-900/50 via-black to-black" />
-
-      {/* Subtle floating orbs */}
-      <motion.div
-        className="absolute top-[15%] left-[10%] w-80 h-80 rounded-full bg-white/[0.02] blur-3xl"
-        animate={{ x: [0, 40, 0], y: [0, -30, 0] }}
-        transition={{ duration: 20, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        className="absolute top-[50%] right-[5%] w-64 h-64 rounded-full bg-zinc-500/[0.02] blur-3xl"
-        animate={{ x: [0, -30, 0], y: [0, 40, 0] }}
-        transition={{ duration: 25, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        className="absolute top-[80%] left-[20%] w-72 h-72 rounded-full bg-white/[0.015] blur-3xl"
-        animate={{ x: [0, 25, 0], y: [0, -20, 0] }}
-        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
-      />
-
-      <div className="relative z-10">
-        {/* Header */}
-        <div className="pt-32 pb-16 px-6">
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-center"
-          >
-            <p className="text-sm font-light tracking-[0.3em] uppercase text-zinc-500">
-              The Story
-            </p>
-            <h1 className="mt-4 text-4xl font-bold tracking-tight text-white sm:text-5xl">
-              Biography
-            </h1>
-            <div className="mx-auto mt-6 h-px w-16 bg-gradient-to-r from-transparent via-zinc-600 to-transparent" />
-          </motion.div>
-        </div>
-
-        {/* Chapters */}
-        <div className="max-w-5xl mx-auto px-6 pb-12">
-          {/* Timeline line — desktop only */}
-          <div className="hidden md:block absolute left-1/2 top-[280px] bottom-48 w-px bg-gradient-to-b from-transparent via-zinc-800 to-transparent" />
-
-          {chapters.map((chapter, index) => {
-            const isEven = index % 2 === 0;
-
-            return (
-              <motion.div
-                key={chapter.id}
-                initial={{ opacity: 0, y: 60 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-80px" }}
-                transition={{ duration: 0.7, ease: "easeOut" }}
-                className={`relative flex flex-col md:flex-row items-center gap-8 md:gap-14 mb-24 last:mb-0 ${
-                  !isEven ? "md:flex-row-reverse" : ""
-                }`}
-              >
-                {/* Image */}
-                <div className="relative flex-shrink-0 group">
-                  {/* Subtle glow behind image */}
-                  <div className="absolute -inset-3 rounded-2xl bg-white/[0.03] blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-                  <div className="relative h-64 w-64 sm:h-72 sm:w-72 lg:h-80 lg:w-80 overflow-hidden rounded-2xl border border-white/10 shadow-lg">
-                    <Image
-                      src={chapter.image}
-                      alt={chapter.title}
-                      fill
-                      className={`object-cover ${chapter.imagePosition} transition-transform duration-700 group-hover:scale-105`}
-                    />
-                    <div className="absolute inset-0 ring-1 ring-inset ring-white/5 rounded-2xl" />
-                  </div>
-                </div>
-
-                {/* Text */}
-                <div
-                  className={`flex-1 text-center ${
-                    isEven ? "md:text-left" : "md:text-right"
-                  }`}
-                >
-                  <span className="inline-block px-3 py-1 text-xs font-light tracking-widest uppercase rounded-full border border-white/10 bg-white/5 text-zinc-400">
-                    {chapter.year}
-                  </span>
-                  <h2 className="mt-4 text-2xl font-semibold text-white sm:text-3xl">
-                    {chapter.title}
-                  </h2>
-                  <p className="mt-4 text-base leading-relaxed text-zinc-400 sm:text-lg">
-                    {chapter.text}
-                  </p>
-                </div>
-              </motion.div>
-            );
-          })}
-        </div>
-
-        {/* Closing quote */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="pb-24 text-center max-w-2xl mx-auto px-6"
-        >
-          <div className="h-px w-16 mx-auto bg-gradient-to-r from-transparent via-zinc-600 to-transparent mb-8" />
-          <p className="text-lg font-light italic text-zinc-500">
-            "Music is the universal language that speaks directly to the soul."
+    <>
+      {/* Opening */}
+      <section className="wrap flex flex-wrap items-end gap-14 pb-24 pt-16 md:gap-20 md:pb-[150px] md:pt-24">
+        <div className="min-w-0 flex-[1_1_420px]">
+          <p className="label text-brass-light">Biography</p>
+          <h1 className="mt-7 font-display text-[clamp(48px,6vw,96px)] font-normal leading-[0.98] tracking-[-0.01em]">
+            <em>Juri</em> Nardelli
+          </h1>
+          <div className="mt-10 h-px w-16 bg-brass" />
+          <p className="mt-8 max-w-[520px] font-display text-[clamp(22px,2vw,28px)] leading-[1.4] text-ivory">
+            Italian pianist, performer and teacher.
           </p>
-          <p className="mt-4 text-sm text-zinc-600">— Juri Nardelli</p>
-        </motion.div>
+          <p className="mt-6 max-w-[520px] text-[16px] leading-[1.85] text-body">
+            An award-winning pianist, he performs as soloist, chamber musician
+            and répétiteur, and teaches pianists of all levels from around the
+            world.
+          </p>
+        </div>
+        <figure className="relative m-0 aspect-[4/5] min-w-0 flex-[1.1_1_440px] overflow-hidden">
+          <Image
+            src="/photos/portrait-headshot.jpg"
+            alt="Portrait of Juri Nardelli at the piano"
+            fill
+            priority
+            sizes="(min-width: 1024px) 50vw, 90vw"
+            className="object-cover object-[52%_40%]"
+          />
+        </figure>
+      </section>
+
+      {/* I. Training */}
+      <section className="border-t border-line">
+        <div className="wrap section-y grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <div>
+            <SectionLabel numeral="I." label="Training" />
+            <h2 className="mt-8 font-display text-[clamp(32px,3.2vw,46px)] font-normal leading-[1.15]">
+              From Milan and Siena to <em>Maastricht</em>.
+            </h2>
+          </div>
+          <div className="space-y-6 text-[16px] leading-[1.85] text-body md:pt-[86px]">
+            <p>
+              Born in Italy, Juri Nardelli began playing the piano as a child.
+              He trained at the Conservatorio G. Verdi in Milan and at the
+              Istituto Superiore di Studi Musicali Rinaldo Franci in Siena.
+            </p>
+            <p>
+              He went on to the Conservatorium Maastricht, where he completed
+              his Master of Music in Piano Performance and graduated with full
+              marks and the highest distinction. During his studies he also
+              specialised as a collaborative pianist, working with singers and
+              instrumentalists.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Image band */}
+      <div className="relative h-[clamp(300px,48vw,680px)] overflow-hidden">
+        <Image
+          src="/photos/playing-beige.jpg"
+          alt="Juri Nardelli playing the piano"
+          fill
+          sizes="100vw"
+          className="object-cover object-[50%_40%]"
+        />
       </div>
-    </section>
+
+      {/* II. On stage */}
+      <section className="section-y bg-band px-[5vw]">
+        <div className="mx-auto grid max-w-[1320px] gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <div>
+            <SectionLabel numeral="II." label="On stage" />
+            <h2 className="mt-8 font-display text-[clamp(32px,3.2vw,46px)] font-normal leading-[1.15]">
+              Soloist, chamber musician, <em>répétiteur</em>.
+            </h2>
+          </div>
+          <div className="md:pt-[86px]">
+            <div className="space-y-6 text-[16px] leading-[1.85] text-body">
+              <p>
+                He has performed as soloist, chamber musician and opera
+                répétiteur in Italy, the Netherlands, France, Belgium, Germany,
+                Spain and the United Kingdom, and has worked with artists
+                including the conductor Christopher Franklin and the
+                mezzo-soprano Siena Licht Miller.
+              </p>
+              <p>His concerts have taken him to stages that include:</p>
+            </div>
+            <div className="mt-10">
+              <VenueList />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* III. Teaching */}
+      <section className="wrap section-y grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+        <div>
+          <SectionLabel numeral="III." label="Teaching" />
+          <h2 className="mt-8 font-display text-[clamp(32px,3.2vw,46px)] font-normal leading-[1.15]">
+            Teaching pianists <em>of all levels</em>.
+          </h2>
+        </div>
+        <div className="md:pt-[86px]">
+          <div className="space-y-6 text-[16px] leading-[1.85] text-body">
+            <p>
+              Alongside his concert activity, he teaches pianists of all levels
+              from around the world. Since 2020 he has taught online, which
+              allows him to work closely with students wherever they live.
+            </p>
+            <p>
+              Today his online academy is built for adults: complete beginners
+              who have always wanted to play, and returning pianists who want
+              to finally master the music they love.
+            </p>
+          </div>
+          <div className="mt-12 flex flex-wrap items-center gap-6">
+            <Link href="/learn" className="btn-primary">
+              Academy
+            </Link>
+            <Link href="/contact" className="btn-text">
+              Contact
+            </Link>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

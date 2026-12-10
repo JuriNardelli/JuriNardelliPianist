@@ -22,7 +22,7 @@ export function BiographyCTA() {
           Ready to Start Your Journey?
         </h2>
         <p className="mt-4 text-lg text-zinc-400">
-          Learn from someone who's been there. Get concert-level guidance and
+          Learn from someone who&apos;s been there. Get concert-level guidance and
           transform your playing.
         </p>
 

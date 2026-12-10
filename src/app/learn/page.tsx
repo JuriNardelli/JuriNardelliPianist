@@ -7,7 +7,7 @@ import { JsonLd, COURSE_JSONLD } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "Learn Piano With a Concert Pianist | Juri Nardelli",
   description:
-    "Free practice guide + private online piano lessons for adults. Whether you're starting from zero or ready to level up — get concert-level guidance from a pianist trained under a Liszt Competition winner.",
+    "Free practice guide + private online piano lessons for adults. Whether you're starting from zero or ready to level up Concert-level guidance from an Italian concert pianist.",
   keywords: [
     "learn piano",
     "piano lessons online",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     url: "https://jurinardelli.com/learn",
     images: [
       {
-        url: "https://jurinardelli.com/bio/mentor-portrait.jpg",
+        url: "https://jurinardelli.com/og.jpg",
         width: 1200,
         height: 630,
         alt: "Juri Nardelli — Concert Pianist & Piano Mentor",
@@ -41,7 +41,7 @@ export default function LearnLandingPage() {
     <>
       <JsonLd data={COURSE_JSONLD} />
       <Navbar />
-      <main className="bg-black">
+      <main>
         <LearnPage />
       </main>
       <Footer />

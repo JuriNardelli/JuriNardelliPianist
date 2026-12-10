@@ -1,45 +1,38 @@
-import { Navbar } from "@/components/Navbar";
-import { CheckCircle } from "lucide-react";
 import Link from "next/link";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 
 export const metadata = {
-  title: "Welcome! | Juri Nardelli Academy",
+  title: "Welcome | Juri Nardelli Academy",
   description: "Your mentorship journey begins now.",
+  robots: { index: false, follow: false },
 };
 
 export default function SuccessPage() {
   return (
     <>
       <Navbar />
-      <main className="flex min-h-screen items-center justify-center bg-black px-6">
-        <div className="max-w-md text-center">
-          <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-green-500/20">
-            <CheckCircle className="h-10 w-10 text-green-500" />
-          </div>
-
-          <h1 className="mt-8 text-3xl font-bold text-white">
-            Welcome to the Academy!
+      <main className="wrap section-y">
+        <div className="max-w-[640px]">
+          <p className="label text-brass-light">Academy</p>
+          <h1 className="mt-7 font-display text-[clamp(40px,5vw,72px)] font-normal leading-[1.05]">
+            Welcome to the <em>Academy</em>.
           </h1>
-
-          <p className="mt-4 text-lg text-zinc-400">
-            Your payment was successful. I'm excited to begin this journey with you.
+          <div className="mt-10 h-px w-16 bg-brass" />
+          <p className="mt-8 text-[17px] leading-[1.8] text-body">
+            Your payment was successful. I&apos;m excited to begin this journey
+            with you.
           </p>
-
-          <p className="mt-6 text-zinc-500">
-            You'll receive a confirmation email shortly with next steps to schedule
-            your first lesson.
+          <p className="mt-5 text-[16px] leading-[1.85] text-body">
+            You&apos;ll receive a confirmation email shortly with next steps to
+            schedule your first lesson.
           </p>
-
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:justify-center">
-            <Link
-              href="/"
-              className="inline-flex items-center justify-center rounded-full border border-zinc-700 bg-zinc-900/80 px-6 py-3 text-sm font-medium text-white transition-all hover:border-zinc-600 hover:bg-zinc-800"
-            >
-              Return Home
-            </Link>
-          </div>
+          <Link href="/" className="btn-primary mt-12">
+            Return home
+          </Link>
         </div>
       </main>
+      <Footer simple />
     </>
   );
 }
